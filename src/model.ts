@@ -98,14 +98,14 @@ export class Adventure {
       y: this.flying
         ? [300, 170, 330, 200, 280][i]
         : world.id === "recipe"
-          ? 270
+          ? 220
           : GROUND - 45,
       done: false,
       number: i + 1,
     }));
     this.platforms = [440, 1040, 1650, 2280, 2940].map((x) => ({
       x,
-      y: world.id === "recipe" ? 315 : 350,
+      y: world.id === "recipe" ? 265 : 350,
       width: 200,
       life: Infinity,
     }));
